@@ -34,3 +34,7 @@ with text and voice-based interviews.
 streamlit run app.py
 # AI-Mock-Interview-System
 An AI-powered mock interview system that generates interview questions, converts voice answers into text, evaluates responses, and provides personalized feedback using Gemini AI.
+## Live Demo
+
+Try the AI Mock Interview System:
+[Open Application](https://ai-mock-interview-systemgit-wnosjx7blzn825pn4phdee.streamlit.app/)
