@@ -1,0 +1,34 @@
+
+# AI Mock Interview System
+
+An AI-powered interview practice application
+with text and voice-based interviews.
+
+## Features
+- AI-generated interview questions
+- Text-based answers
+- Voice-based answers
+- AI answer evaluation
+- Performance feedback
+- Final interview report
+
+## Technologies
+- Python
+- Streamlit
+- Google Gemini API
+- gTTS
+
+## Installation
+
+1. Clone the repository.
+2. Create a virtual environment.
+3. Install dependencies:
+
+   pip install -r requirements.txt
+
+4. Create a .env file.
+5. Add your Gemini API key.
+
+## Run the application
+
+streamlit run app.py
